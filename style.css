@@ -1,0 +1,132 @@
+@import url("https://fonts.googleapis.com/css2?family=Pacifico&family=Poppins:wght@300;400;500;600&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  --primary: #4a5df9;
+  --inputBg: #121212;
+  --inputGray: rgb(85, 85, 85);
+  --textColor: #a8a8a8;
+
+  padding: 32px; 
+  font-family: "Poppins", sans-serif;
+  background-color: black;
+  display: flex;
+  justify-content: center;
+  color: var(--textColor);
+}
+
+.ig {
+  width: 350px;
+  margin-top: 100px;
+  padding: 16px; 
+  border: 1px solid var(--inputGray);
+  border-radius: 5px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 14px; 
+}
+
+a {
+  text-decoration: none;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+}
+
+a:hover {
+  opacity: 0.7;
+}
+
+.ig h1 {
+  font-family: "Pacifico", cursive;
+  font-weight: 400;
+  color: white;
+  font-size: 34px; }
+
+.ig .desc {
+  font-size: 14px; 
+  font-weight: 500;
+}
+
+.log-in-with-fb {
+  background-color: var(--primary);
+  padding: 7px 10px;
+  color: white;
+  border-radius: 5px;
+  width: 100%;
+  gap: 6px; 
+}
+
+.field {
+  position: relative;
+  width: 100%;
+}
+
+.field input {
+  width: 100%;
+  padding: 18px 12px 6px 12px;
+  border: 1px solid var(--inputGray);
+  background-color: var(--inputBg);
+  border-radius: 5px;
+  color: white;
+  outline: none;
+  font-size: 14px; 
+  transition: 0.2s ease;
+}
+
+.field span {
+  position: absolute;
+  left: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 13px; 
+  color: var(--textColor);
+  pointer-events: none;
+  transition: 0.2s ease;
+}
+
+.field input:focus + span,
+.field input:valid + span {
+  top: 6px;
+  font-size: 10px; 
+  color: var(--primary);
+}
+
+.field input:focus {
+  border-color: var(--primary);
+}
+
+.disclaimer {
+  font-size: 10px;
+}
+
+.sign-up {
+  padding: 10px 12px;
+  width: 100%;
+  border-radius: 5px;
+  background: var(--primary);
+  color: white;
+}
+
+.or {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px; 
+  width: 100%;
+}
+
+.or > div {
+  flex: 1;
+  height: 1px; 
+  background-color: var(--textColor);
+  opacity: 0.4;
+}
